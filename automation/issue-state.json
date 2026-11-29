@@ -1,31 +1,10 @@
 {
   "week_of": "2026-11-30",
-  "status": "drafted",
+  "status": "idle",
   "last_proposed": "2026-11-29",
-  "topics": [
-    {
-      "title": "A stolen API key let hackers slip a backdoor into Cursor's Claude Code extension",
-      "why": "Cursor confirmed this month that a compromised Fireworks AI key led to a trojanized extension trying to plant SSH keys, a live preview of what AI supply-chain attacks actually look like."
-    },
-    {
-      "title": "Anthropic held back its most capable model because it's too good at finding exploits",
-      "why": "The administration reversed course on dropping AI security reviews after Anthropic judged its unreleased Claude Mythos model too dangerous to ship, over its own vulnerability-hunting ability."
-    },
-    {
-      "title": "Apple just tightened macOS permissions because AI agents can't be trusted with your files yet",
-      "why": "Apple restricted what desktop AI agents can quietly access this month, the clearest sign yet that agentic software is outrunning the guardrails meant to contain it."
-    },
-    {
-      "title": "Companies are hiring AI 'governance' specialists faster than AI builders",
-      "why": "Fortune 500 postings tracked by Draup show demand concentrated on governance and orchestration roles, not raw model-building skills, a hint about where the real openings are."
-    },
-    {
-      "title": "Scale AI and Surge AI are being sued by the people training their models",
-      "why": "Lawsuits allege AI trainers were paid less than promised and exposed to traumatic content, right as trainer-platform listings ($18-$350/hr) are pitched as this year's best AI side income."
-    }
-  ],
+  "topics": [],
   "rejected_titles": [],
-  "picked_topic": "A stolen API key let hackers slip a backdoor into Cursor's Claude Code extension",
-  "pr_number": 141,
+  "picked_topic": null,
+  "pr_number": null,
   "last_updated": "2026-11-29T00:00:00Z"
 }
