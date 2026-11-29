@@ -6,7 +6,14 @@
     <description>Career signals for the AI economy — AI jobs, vetted training platforms, and plain-English breakdowns of what's actually happening in AI. Free, every Monday.</description>
     <language>en-us</language>
     <atom:link href="https://www.fowl-ai.com/feed.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Mon, 23 Nov 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 00:00:00 GMT</lastBuildDate>
+    <item>
+      <title>Issue 28: A stolen key at an AI vendor let hackers slip a backdoor into Cursor's own Claude Code extension — and up to 5,000 developers installed it before anyone caught on.</title>
+      <link>https://www.fowl-ai.com/issues/2026-11-30/</link>
+      <guid isPermaLink="true">https://www.fowl-ai.com/issues/2026-11-30/</guid>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
+      <description>Cursor confirmed a stolen Fireworks AI key let attackers slip a backdoored Claude Code extension onto its own marketplace for 11 hours, reaching up to 5,000 developers. Here's how it happened, the wider pattern of AI supply-chain attacks, and the new security jobs it's creating.</description>
+    </item>
     <item>
       <title>Issue 27: OpenAI's new models aren't built to win a leaderboard. They're priced for the job you do on a Tuesday.</title>
       <link>https://www.fowl-ai.com/issues/2026-11-23/</link>
