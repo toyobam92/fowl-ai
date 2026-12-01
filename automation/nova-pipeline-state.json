@@ -1,9 +1,22 @@
 {
-  "status": "idle",
-  "last_proposed": "2026-11-26",
-  "publish_date": null,
-  "tone": null,
-  "topics": [],
+  "status": "awaiting_topic_pick",
+  "last_proposed": "2026-12-01",
+  "publish_date": "2026-12-02",
+  "tone": "professional",
+  "topics": [
+    {
+      "title": "Anthropic's Nasdaq debut becomes the biggest IPO ever",
+      "why": "A $1.5 trillion valuation on day one is the clearest signal yet that AI labs themselves, not just AI tools, are where investors are betting the next decade."
+    },
+    {
+      "title": "OpenAI ships GPT-6.2 Astra and Sol, its new flagship pair",
+      "why": "Cheaper, faster frontier models change the math on what's actually worth automating at your desk this week, not someday."
+    },
+    {
+      "title": "AI overtakes every other reason for US layoffs in 2026",
+      "why": "If 'AI' is now the official line for cutting a team, it's worth knowing what's really driving the cuts versus what's just convenient cover."
+    }
+  ],
   "rejected_titles": [],
   "picked_topic": null,
   "script": null,
@@ -13,5 +26,5 @@
   "pr_number": null,
   "pr_branch": null,
   "video_id": null,
-  "last_updated": "2026-11-30T00:00:00Z"
+  "last_updated": "2026-12-01T00:00:00Z"
 }
