@@ -1,5 +1,5 @@
 {
-  "status": "pr_open",
+  "status": "rendering",
   "last_proposed": "2026-12-06",
   "publish_date": "2026-12-07",
   "tone": "casual-professional",
@@ -32,6 +32,6 @@
   "look_alternates": [],
   "pr_number": 142,
   "pr_branch": "update/nova-2026-12-07",
-  "video_id": null,
+  "video_id": "d6975332144758ca3aac53c78f3bdae4",
   "last_updated": "2026-12-06T00:00:00Z"
 }
