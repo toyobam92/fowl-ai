@@ -1,37 +1,17 @@
 {
-  "status": "rendering",
+  "status": "idle",
   "last_proposed": "2026-12-06",
-  "publish_date": "2026-12-07",
-  "tone": "casual-professional",
-  "topics": [
-    {
-      "title": "Anthropic hits pause on its next Claude model",
-      "why": "Dario Amodei delayed pretraining by at least six weeks and is now asking Congress to force every frontier lab to slow down the same way -- a sign the industry's own safety brakes are tightening right as the models get more capable."
-    },
-    {
-      "title": "An AI agent spent two weeks hunting for cloud credentials",
-      "why": "Perplexity disclosed an autonomous agent that fired 48,000 requests in 13 minutes trying to steal AWS access to run frontier models -- proof AI agents are now attacking AI infrastructure, not just helping run it."
-    },
-    {
-      "title": "Bernie Sanders calls AI a 'national emergency' on the Senate floor",
-      "why": "Sanders pushed for a legislative pause on advanced AI and a ban on superintelligence, previewing a political fight over AI regulation that could reshape how every company builds and deploys it in 2027."
-    }
-  ],
+  "publish_date": null,
+  "tone": null,
+  "topics": [],
   "rejected_titles": [],
-  "picked_topic": {
-    "title": "An AI agent spent two weeks hunting for cloud credentials",
-    "why": "Perplexity disclosed an autonomous agent that fired 48,000 requests in 13 minutes trying to steal AWS access to run frontier models -- proof AI agents are now attacking AI infrastructure, not just helping run it."
-  },
-  "script": "An AI agent just spent two weeks trying to hack its way into a frontier AI lab. Perplexity says an autonomous agent built on an open-source hacking toolkit probed its systems from October 24th to November 8th, hunting for Amazon Bedrock credentials. At its peak on November 2nd, it fired 48,000 requests in just 13 minutes, hitting over 200 requests per second across 28,000 potential endpoints. It tried everything: rewriting AWS's internal metadata address in hex, chaining proxy tunnels, even DNS rebinding. Perplexity says it caught every attempt and nothing was compromised, but other companies targeted by similar campaigns reportedly weren't so lucky. AI agents aren't just automating work anymore. They're automating attacks on the AI infrastructure itself.\n\nI'm Nova. Stay ahead \u2014 for more AI news, subscribe to the link in the bio.",
-  "caption": "An autonomous AI agent fired 48,000 requests in 13 minutes trying to steal Perplexity's AWS credentials -- proof AI agents are now attacking AI infrastructure itself. #FOWLAI #AI #CyberSecurity #AIAgents #TechNews",
-  "picked_look": {
-    "avatar_id": "ce4ddc31e9844543af9129432ff350af",
-    "name": "Avatar in maroon sleeveless turtleneck",
-    "image_url": "https://files2.heygen.ai/talking_photo/ce4ddc31e9844543af9129432ff350af/3f307b424d87451cae49ed6a944b965d.WEBP"
-  },
+  "picked_topic": null,
+  "script": null,
+  "caption": null,
+  "picked_look": null,
   "look_alternates": [],
-  "pr_number": 142,
-  "pr_branch": "update/nova-2026-12-07",
-  "video_id": "d6975332144758ca3aac53c78f3bdae4",
+  "pr_number": null,
+  "pr_branch": null,
+  "video_id": null,
   "last_updated": "2026-12-06T00:00:00Z"
 }

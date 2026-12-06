@@ -333,6 +333,22 @@
         "threads": true
       },
       "posted_at": "2026-11-09T02:56:10+00:00"
+    },
+    {
+      "day": "Monday",
+      "publish_date": "2026-12-07",
+      "topic": "An AI agent spent two weeks hunting for cloud credentials",
+      "script": "An AI agent just spent two weeks trying to hack its way into a frontier AI lab. Perplexity says an autonomous agent built on an open-source hacking toolkit probed its systems from October 24th to November 8th, hunting for Amazon Bedrock credentials. At its peak on November 2nd, it fired 48,000 requests in just 13 minutes, hitting over 200 requests per second across 28,000 potential endpoints. It tried everything: rewriting AWS's internal metadata address in hex, chaining proxy tunnels, even DNS rebinding. Perplexity says it caught every attempt and nothing was compromised, but other companies targeted by similar campaigns reportedly weren't so lucky. AI agents aren't just automating work anymore. They're automating attacks on the AI infrastructure itself.\n\nI'm Nova. Stay ahead \u2014 for more AI news, subscribe to the link in the bio.",
+      "caption": "An autonomous AI agent fired 48,000 requests in 13 minutes trying to steal Perplexity's AWS credentials -- proof AI agents are now attacking AI infrastructure itself. #FOWLAI #AI #CyberSecurity #AIAgents #TechNews",
+      "video_path": "https://files2.heygen.ai/aws_pacific/avatar_tmp/da937d7cc0644f95bab03a614327f813/d6975332144758ca3aac53c78f3bdae4.mp4?download_id=7737fd6e-f786-4a2e-993d-86359041aa8a&Expires=1797125992&Signature=guaSlOgeluxioq~zcwNyjfE7LGb0Hq0ScWuDcJIvHMOMubh1AqDHnjwwaZBFnAU~sAPWqFH8yhxcz9UT2aCxc9Un9OA5fq8xmtRsT32O97l9Pk0KKGUA6zau~sxHFZfuUWX~4SdelIrJAAiNnXtH~fnFo-fqGwIwrQlfcs5BjAL-f2xBt0W5IChU~sGLPsb5heZEYj7dsKFEufYo787AmpT1c86NNgvAffAsMrhPlxJQCdvMkkYkbrtDbip~mVlAvyudk~2hF55x5QfRNqUonDblzGJbhFX8bbzpxh7EZFMsG7~HJ71nePJNKMTKs80dFkjkErXr9HpIhdBDOqBZFg__&Key-Pair-Id=K3H8X2ML80PLF9",
+      "avatar_id": "ce4ddc31e9844543af9129432ff350af",
+      "look_name": "Avatar in maroon sleeveless turtleneck",
+      "platforms_published": {
+        "facebook": false,
+        "instagram": false,
+        "tiktok": false,
+        "threads": false
+      }
     }
   ]
 }
