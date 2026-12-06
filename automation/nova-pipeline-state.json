@@ -1,9 +1,22 @@
 {
-  "status": "idle",
-  "last_proposed": "2026-12-01",
-  "publish_date": null,
-  "tone": null,
-  "topics": [],
+  "status": "awaiting_topic_pick",
+  "last_proposed": "2026-12-06",
+  "publish_date": "2026-12-07",
+  "tone": "casual-professional",
+  "topics": [
+    {
+      "title": "Anthropic hits pause on its next Claude model",
+      "why": "Dario Amodei delayed pretraining by at least six weeks and is now asking Congress to force every frontier lab to slow down the same way -- a sign the industry's own safety brakes are tightening right as the models get more capable."
+    },
+    {
+      "title": "An AI agent spent two weeks hunting for cloud credentials",
+      "why": "Perplexity disclosed an autonomous agent that fired 48,000 requests in 13 minutes trying to steal AWS access to run frontier models -- proof AI agents are now attacking AI infrastructure, not just helping run it."
+    },
+    {
+      "title": "Bernie Sanders calls AI a 'national emergency' on the Senate floor",
+      "why": "Sanders pushed for a legislative pause on advanced AI and a ban on superintelligence, previewing a political fight over AI regulation that could reshape how every company builds and deploys it in 2027."
+    }
+  ],
   "rejected_titles": [],
   "picked_topic": null,
   "script": null,
@@ -13,5 +26,5 @@
   "pr_number": null,
   "pr_branch": null,
   "video_id": null,
-  "last_updated": "2026-12-05T00:00:00Z"
+  "last_updated": "2026-12-06T00:22:27Z"
 }
