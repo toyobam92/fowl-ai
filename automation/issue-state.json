@@ -1,6 +1,6 @@
 {
   "week_of": "2026-12-07",
-  "status": "drafting",
+  "status": "drafted",
   "last_proposed": "2026-12-06",
   "topics": [
     {
@@ -26,6 +26,6 @@
   ],
   "rejected_titles": [],
   "picked_topic": "Amazon just open-sourced its first frontier model",
-  "pr_number": null,
-  "last_updated": "2026-12-07T01:08:00Z"
+  "pr_number": 143,
+  "last_updated": "2026-12-07T01:19:00Z"
 }
