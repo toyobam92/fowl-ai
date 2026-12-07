@@ -6,7 +6,14 @@
     <description>Career signals for the AI economy — AI jobs, vetted training platforms, and plain-English breakdowns of what's actually happening in AI. Free, every Monday.</description>
     <language>en-us</language>
     <atom:link href="https://www.fowl-ai.com/feed.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Mon, 30 Nov 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <item>
+      <title>Issue 29: Amazon just released a 1.1-trillion-parameter model it calls 'open' — and the fine print says otherwise.</title>
+      <link>https://www.fowl-ai.com/issues/2026-12-07/</link>
+      <guid isPermaLink="true">https://www.fowl-ai.com/issues/2026-12-07/</guid>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Amazon released Ergo, a 1.1-trillion-parameter model it calls 'open' — but the license and the benchmarks tell a more complicated story. Plus: the AWS tools built to close the agent pilot-to-production gap, and the hiring data on who's winning and losing it.</description>
+    </item>
     <item>
       <title>Issue 28: A stolen key at an AI vendor let hackers slip a backdoor into Cursor's own Claude Code extension — and up to 5,000 developers installed it before anyone caught on.</title>
       <link>https://www.fowl-ai.com/issues/2026-11-30/</link>
