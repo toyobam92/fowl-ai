@@ -1,31 +1,10 @@
 {
   "week_of": "2026-12-07",
-  "status": "drafted",
+  "status": "idle",
   "last_proposed": "2026-12-06",
-  "topics": [
-    {
-      "title": "Enterprise AI's 90/9 problem",
-      "why": "New Q4 surveys show nearly 9 in 10 companies use AI somewhere, but only 8.6% have agents actually running in production -- the adoption-to-deployment gap just got measured."
-    },
-    {
-      "title": "Forward-deployed engineer is the fastest-growing title in AI",
-      "why": "A tracker of 39 AI companies' job postings shows go-to-market and forward-deployed roles up ~10% in five weeks while research and inference postings shrank -- the hiring mix is visibly shifting."
-    },
-    {
-      "title": "Amazon just open-sourced its first frontier model",
-      "why": "Ergo, a 1.1-trillion-parameter open-weight MoE, puts Amazon in the open-source race alongside Meta and Chinese labs -- a genuine shift in who's giving away frontier weights."
-    },
-    {
-      "title": "Washington just picked a fight with every state AI law",
-      "why": "A federal push to preempt state AI regulation collided with Colorado's twice-postponed AI Act this year -- the state-vs-federal fight is coming to a head right as compliance deadlines move."
-    },
-    {
-      "title": "The AI hiring slump has a ZIP code: entry-level",
-      "why": "Dallas Fed data ties falling job-finding rates for young workers specifically to AI-exposed occupations since late 2022 -- a sharper, more specific claim than the usual 'AI is coming for jobs' line."
-    }
-  ],
+  "topics": [],
   "rejected_titles": [],
-  "picked_topic": "Amazon just open-sourced its first frontier model",
-  "pr_number": 143,
-  "last_updated": "2026-12-07T01:19:00Z"
+  "picked_topic": null,
+  "pr_number": null,
+  "last_updated": "2026-12-07T01:21:00Z"
 }
