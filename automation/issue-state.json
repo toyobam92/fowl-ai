@@ -1,10 +1,31 @@
 {
-  "week_of": "2026-12-07",
-  "status": "idle",
-  "last_proposed": "2026-12-06",
-  "topics": [],
+  "week_of": "2026-12-14",
+  "status": "awaiting_pick",
+  "last_proposed": "2026-12-12",
+  "topics": [
+    {
+      "title": "AI now gets blamed for 1 in 4 layoffs — but hiring, not firing, may be the real signal",
+      "why": "November's Challenger report tallied 20,992 AI-cited US job cuts (28% of the month's total, the highest since May), while economists argue AI's bigger labor-market effect is suppressed hiring, not visible layoffs."
+    },
+    {
+      "title": "Enterprises are quietly taking AI agents off the leash",
+      "why": "New surveys put agent adoption at 65-88% of large enterprises, and multiple reports this quarter describe a shift from supervised copilots to autonomous, human-out-of-the-loop workflows for the first time."
+    },
+    {
+      "title": "The UK just told AI labs the rules it wants — and is asking the world to sign on",
+      "why": "The UK PM set out four principles for frontier AI developers this month, MPs are pushing for an independent regulator with enforcement power, and the UK is shopping an international 'humans stay in control' pact — a different playbook than the US's push to override state AI laws."
+    },
+    {
+      "title": "Data centers are about to ask the grid for 60-200% more power",
+      "why": "EPRI projections released December 2 show installed data-center capacity could grow 60-198%, and new gigawatt-scale connections (TVA's 1.2GW 'Colossus 2') show AI's energy bill arriving in real grids, not just forecasts."
+    },
+    {
+      "title": "Cursor just turned your AI editor into a git host",
+      "why": "Cursor's new 'Origin' embeds git-based code hosting directly inside the AI editor, rolling out in beta this month — a sign coding tools are consolidating the whole dev stack, not just autocomplete."
+    }
+  ],
   "rejected_titles": [],
   "picked_topic": null,
   "pr_number": null,
-  "last_updated": "2026-12-07T01:21:00Z"
+  "last_updated": "2026-12-12T19:09:00Z"
 }
