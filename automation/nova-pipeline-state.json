@@ -1,22 +1,9 @@
 {
-  "status": "awaiting_topic_pick",
+  "status": "idle",
   "last_proposed": "2026-12-08",
-  "publish_date": "2026-12-09",
+  "publish_date": null,
   "tone": "professional",
-  "topics": [
-    {
-      "title": "Anthropic delays its next Claude model over safety concerns",
-      "why": "Dario Amodei pushed the pretraining start of Anthropic's next frontier model from November to January 2027 to harden model-weight security and alignment, a sign the pace of model upgrades knowledge workers plan around may be slowing."
-    },
-    {
-      "title": "Google doubles Gemini 4 Argon's API pricing",
-      "why": "Argon's introductory rate of $2/$10 per million input/output tokens jumps to $4/$20 on December 1, a real line-item cost increase for any team that shipped on launch pricing."
-    },
-    {
-      "title": "Aries Global raises $500M to buy B2B software and bolt on AI",
-      "why": "General Catalyst's $500M bet on an AI roll-up shows AI-native buyers now acquiring legacy B2B software companies outright and running them on in-house AI, instead of just competing with them."
-    }
-  ],
+  "topics": [],
   "rejected_titles": [],
   "picked_topic": null,
   "script": null,
@@ -26,5 +13,5 @@
   "pr_number": null,
   "pr_branch": null,
   "video_id": null,
-  "last_updated": "2026-12-08T00:00:00Z"
+  "last_updated": "2026-12-12T00:00:00Z"
 }
