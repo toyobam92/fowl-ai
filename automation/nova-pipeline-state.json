@@ -1,9 +1,22 @@
 {
-  "status": "idle",
-  "last_proposed": "2026-12-08",
-  "publish_date": null,
-  "tone": "professional",
-  "topics": [],
+  "status": "awaiting_topic_pick",
+  "last_proposed": "2026-12-13",
+  "publish_date": "2026-12-14",
+  "tone": "casual-professional",
+  "topics": [
+    {
+      "title": "Google's Nano Banana 3 lands with pro-grade object editing, free in Gemini",
+      "why": "Knowledge workers doing decks, mockups, and marketing visuals now get Photoshop-style single-object edits and 8K upscaling for free, no design software required."
+    },
+    {
+      "title": "AI-attributed layoffs hit ~21,000 in November, the highest monthly total since May",
+      "why": "Challenger's new report puts 2026's AI-linked job cuts over 142,000 — a real-time signal of how fast companies are restructuring roles around AI, worth tracking if you're planning your own career moves."
+    },
+    {
+      "title": "DatologyAI raises $100M at a $1B valuation on the data-curation bet",
+      "why": "A startup that just curates training data (not models) 10x'd its revenue in under a year — a sign the real AI money is moving into picks-and-shovels infrastructure, not just chatbots."
+    }
+  ],
   "rejected_titles": [],
   "picked_topic": null,
   "script": null,
@@ -13,5 +26,5 @@
   "pr_number": null,
   "pr_branch": null,
   "video_id": null,
-  "last_updated": "2026-12-12T00:00:00Z"
+  "last_updated": "2026-12-13T00:20:00Z"
 }
