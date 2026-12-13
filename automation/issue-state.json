@@ -1,6 +1,6 @@
 {
   "week_of": "2026-12-14",
-  "status": "awaiting_pick",
+  "status": "drafting",
   "last_proposed": "2026-12-12",
   "topics": [
     {
@@ -25,8 +25,8 @@
     }
   ],
   "rejected_titles": [],
-  "picked_topic": null,
+  "picked_topic": "Data centers are about to ask the grid for 60-200% more power",
   "pr_number": null,
-  "last_updated": "2026-12-12T19:09:00Z",
-  "nudged_at": "2026-12-13T19:09:00Z"
+  "last_updated": "2026-12-13T22:10:00Z",
+  "nudged_at": null
 }
