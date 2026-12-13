@@ -6,7 +6,14 @@
     <description>Career signals for the AI economy — AI jobs, vetted training platforms, and plain-English breakdowns of what's actually happening in AI. Free, every Monday.</description>
     <language>en-us</language>
     <atom:link href="https://www.fowl-ai.com/feed.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Mon, 07 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <item>
+      <title>Issue 30: The AI boom just sent the real bill to the power grid. This week, two senators tried to intercept it before it reaches yours.</title>
+      <link>https://www.fowl-ai.com/issues/2026-12-14/</link>
+      <guid isPermaLink="true">https://www.fowl-ai.com/issues/2026-12-14/</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
+      <description>EPRI's new forecast says AI data centers could use up to 17% of U.S. electricity by 2030. Here's the Memphis grid hookup making it real, the bill two senators want to stop from reaching you, and the power-engineering jobs it's creating.</description>
+    </item>
     <item>
       <title>Issue 29: Amazon just released a 1.1-trillion-parameter model it calls 'open' — and the fine print says otherwise.</title>
       <link>https://www.fowl-ai.com/issues/2026-12-07/</link>
