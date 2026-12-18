@@ -1,9 +1,37 @@
 {
-  "status": "idle",
-  "last_proposed": null,
-  "batch_date": null,
-  "comments": [],
+  "status": "pr_open",
+  "last_proposed": "2026-12-15",
+  "batch_date": "2026-12-15",
+  "pr_branch": "update/engage-2026-12-15",
   "pr_number": null,
-  "pr_branch": null,
-  "last_updated": null
+  "comments": [
+    {
+      "platform": "threads",
+      "target": "Perplexity",
+      "post_url": "https://www.threads.com/@perplexity",
+      "reply_to_id": null,
+      "text": "The handoff/review structure is the real shift -- teammates checking each other's work still needs someone to own quality control. Curious if you're tracking how often the owner overrides a handoff; that number tells you if this saves review time or just relocates it.",
+      "status": "proposed",
+      "context": "Perplexity launched multiplayer Teammates on Dec 9, 2026 -- multiple AI agents plus invited humans sharing one Project chat, handing off tasks and reviewing each other's output. Find the specific post on the Threads profile above (search 'multiplayer' or 'Teammates')."
+    },
+    {
+      "platform": "instagram",
+      "target": "Canva",
+      "post_url": "https://www.instagram.com/canva/",
+      "reply_to_id": null,
+      "text": "Going from many specialized agents to one orchestrator running whole projects start-to-finish is the bet here -- not just capability, but cost (up to 95% cheaper per your own numbers). What happens when step 3 of 6 goes sideways with no checkpoint before final output?",
+      "status": "proposed",
+      "context": "Canva launched Cora, a single AI agent that replaces its prior multi-agent assistant and runs full design projects end-to-end, on Dec 8, 2026. Find the specific Cora launch post on the Instagram profile above."
+    },
+    {
+      "platform": "threads",
+      "target": "Anthropic",
+      "post_url": "https://www.threads.com/@anthropicai",
+      "reply_to_id": null,
+      "text": "Scaling from 5 to 150+ countries is a strong reliability signal, but the detail worth tracking: users still can't watch Duet work in real time. For a proactive agent acting without a prompt each time, that visibility gap is what slows enterprise trust, not capability.",
+      "status": "proposed",
+      "context": "Anthropic took Claude Duet, its always-on proactive agent, out of research preview and expanded it from 5 to 150+ countries on Dec 10, 2026. Find the specific Duet GA post on the Threads profile above."
+    }
+  ],
+  "last_updated": "2026-12-15"
 }
