@@ -1,11 +1,32 @@
 {
-  "week_of": "2026-12-14",
-  "status": "idle",
-  "last_proposed": "2026-12-12",
-  "topics": [],
+  "week_of": "2026-12-21",
+  "status": "awaiting_pick",
+  "last_proposed": "2026-12-20",
+  "topics": [
+    {
+      "title": "Two surveys, same month, opposite answers: 74% of enterprises use AI agents, or 8.6% do",
+      "why": "Menlo Ventures says agent use in enterprises jumped from 27% to 74% this year, while a 120,000-company survey puts agents-in-production at 8.6% — a split wide enough to ask what 'using AI' even means in 2026."
+    },
+    {
+      "title": "The UK just ordered Meta to keep rival AI agents working inside WhatsApp",
+      "why": "An interim UK order forcing a platform to let competing AI agents operate on its messaging app is a new kind of regulatory move — interoperability enforcement aimed squarely at AI, not antitrust-as-usual."
+    },
+    {
+      "title": "AI-attributed layoffs jumped 16x in one month, even as total layoffs fell",
+      "why": "Challenger data shows AI-tied job cuts went from 1,265 in October to nearly 21,000 in November, inside a year where overall layoff announcements are down 41% — a sharper, narrower story than 'AI is taking jobs.'"
+    },
+    {
+      "title": "AI skills now pay a 62% wage premium — at companies that still aren't using AI",
+      "why": "PwC finds a 62% pay bump for AI-related skills the same year Adecco finds only 18% of US firms have actually integrated AI into core workflows — a gap workers can plan a career around."
+    },
+    {
+      "title": "The average company now runs 13 AI agents. Nobody designed for that.",
+      "why": "Salesforce's Agentic Enterprise Index puts the average at 13 agents per business as Google starts shipping its own Workspace agent — 'agent sprawl' is becoming an operational problem before it's a strategic one."
+    }
+  ],
   "rejected_titles": [],
   "picked_topic": null,
   "pr_number": null,
-  "last_updated": "2026-12-13T22:21:30Z",
+  "last_updated": "2026-12-20T23:10:00Z",
   "nudged_at": null
 }
