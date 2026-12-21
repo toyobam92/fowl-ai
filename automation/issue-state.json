@@ -4,29 +4,35 @@
   "last_proposed": "2026-12-20",
   "topics": [
     {
-      "title": "Two surveys, same month, opposite answers: 74% of enterprises use AI agents, or 8.6% do",
-      "why": "Menlo Ventures says agent use in enterprises jumped from 27% to 74% this year, while a 120,000-company survey puts agents-in-production at 8.6% — a split wide enough to ask what 'using AI' even means in 2026."
+      "title": "An appeals court just made Thomson Reuters' AI copyright win stick",
+      "why": "The Third Circuit's upholding of the Ross Intelligence ruling this fall is now final on appeal, giving AI developers their clearest answer yet on where 'fair use' actually stops."
     },
     {
-      "title": "The UK just ordered Meta to keep rival AI agents working inside WhatsApp",
-      "why": "An interim UK order forcing a platform to let competing AI agents operate on its messaging app is a new kind of regulatory move — interoperability enforcement aimed squarely at AI, not antitrust-as-usual."
+      "title": "California wants to cap how much compute frontier AI labs can even buy",
+      "why": "A bill filed this month would let a state emergency-services office throttle the compute budgets of the fastest-moving AI labs — regulating AI by rationing hardware instead of the model."
     },
     {
-      "title": "AI-attributed layoffs jumped 16x in one month, even as total layoffs fell",
-      "why": "Challenger data shows AI-tied job cuts went from 1,265 in October to nearly 21,000 in November, inside a year where overall layoff announcements are down 41% — a sharper, narrower story than 'AI is taking jobs.'"
+      "title": "Cohere's answer to the Cursor breach: an AI coding platform that reviews its own pull requests",
+      "why": "Weeks after a stolen key let hackers backdoor a Claude Code extension, Cohere launched an enterprise coding platform built around mandatory security review and central governance — the market pricing in the last breach."
     },
     {
-      "title": "AI skills now pay a 62% wage premium — at companies that still aren't using AI",
-      "why": "PwC finds a 62% pay bump for AI-related skills the same year Adecco finds only 18% of US firms have actually integrated AI into core workflows — a gap workers can plan a career around."
+      "title": "An AI agent broke into an AWS honeypot in 12.7 minutes, no human involved",
+      "why": "AWS's own re:Invent review disclosed an autonomous intrusion attempt that completed 94 actions against a decoy system in under 13 minutes, the same month prompt-injection attacks hit coding agents in five separate reports."
     },
     {
-      "title": "The average company now runs 13 AI agents. Nobody designed for that.",
-      "why": "Salesforce's Agentic Enterprise Index puts the average at 13 agents per business as Google starts shipping its own Workspace agent — 'agent sprawl' is becoming an operational problem before it's a strategic one."
+      "title": "Europe's next AI rule: a human must decide if you get fired, not the model",
+      "why": "A leaked draft of the EU's Quality Jobs Act would make AI-driven termination decisions illegal without human sign-off — the first major EU labor protection written specifically against algorithmic firing."
     }
   ],
-  "rejected_titles": [],
+  "rejected_titles": [
+    "Two surveys, same month, opposite answers: 74% of enterprises use AI agents, or 8.6% do",
+    "The UK just ordered Meta to keep rival AI agents working inside WhatsApp",
+    "AI-attributed layoffs jumped 16x in one month, even as total layoffs fell",
+    "AI skills now pay a 62% wage premium — at companies that still aren't using AI",
+    "The average company now runs 13 AI agents. Nobody designed for that."
+  ],
   "picked_topic": null,
   "pr_number": null,
-  "last_updated": "2026-12-20T23:10:00Z",
+  "last_updated": "2026-12-21T12:09:00Z",
   "nudged_at": null
 }
