@@ -1,22 +1,9 @@
 {
-  "status": "awaiting_topic_pick",
+  "status": "idle",
   "last_proposed": "2026-12-17",
-  "publish_date": "2026-12-18",
-  "tone": "casual-professional",
-  "topics": [
-    {
-      "title": "Google ships Nano Banana 3 — AI image editing goes object-by-object",
-      "why": "It lets anyone isolate and edit just one object in an image (or split it into layers) without regenerating the whole scene, which matters if you make marketing or deck visuals and are tired of full re-rolls."
-    },
-    {
-      "title": "Nvidia, Microsoft, OpenAI and Notion team up on AI interoperability — without Anthropic or Google",
-      "why": "The group building toward 'portable' AI skills and instructions left out the two companies behind MCP and A2A, the very standards it says it's building on — worth watching if you don't want your AI setup locked to one vendor's camp."
-    },
-    {
-      "title": "Devin-maker Cognition triples to a $78B valuation in three months",
-      "why": "A $3B+ raise for an AI coding-agent startup, three months after its last round doubled it, is a strong signal investors think autonomous coding agents are about to eat real engineering work, not just autocomplete it."
-    }
-  ],
+  "publish_date": null,
+  "tone": null,
+  "topics": [],
   "rejected_titles": [],
   "picked_topic": null,
   "script": null,
@@ -26,5 +13,5 @@
   "pr_number": null,
   "pr_branch": null,
   "video_id": null,
-  "last_updated": "2026-12-17T01:21:00Z"
+  "last_updated": "2026-12-21T00:20:00Z"
 }
