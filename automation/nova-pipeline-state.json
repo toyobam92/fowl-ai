@@ -1,9 +1,22 @@
 {
-  "status": "idle",
-  "last_proposed": "2026-12-17",
-  "publish_date": null,
-  "tone": null,
-  "topics": [],
+  "status": "awaiting_topic_pick",
+  "last_proposed": "2026-12-22",
+  "publish_date": "2026-12-23",
+  "tone": "professional",
+  "topics": [
+    {
+      "title": "AI coding startup Cognition triples its valuation to $78B in 3 months",
+      "why": "Shows where investor money is actually chasing right now — practical coding agents, not just frontier labs — and how fast valuations are moving."
+    },
+    {
+      "title": "Four states sue OpenAI, Anthropic, Meta, Google and Chinese AI firms over 'catastrophic' AI risks",
+      "why": "The suit asks courts to force independent safety reviews before next-gen models ship — a regulatory move that could bite well before Congress acts."
+    },
+    {
+      "title": "Former OpenAI and Anthropic staff swear under oath their employers cut safety corners to win the AI race",
+      "why": "Sworn declarations from inside two of the most trusted AI labs claim speed beat safety internally, landing right as regulators and the public are watching closest."
+    }
+  ],
   "rejected_titles": [],
   "picked_topic": null,
   "script": null,
@@ -13,5 +26,5 @@
   "pr_number": null,
   "pr_branch": null,
   "video_id": null,
-  "last_updated": "2026-12-21T00:20:00Z"
+  "last_updated": "2026-12-22T00:25:00Z"
 }
